@@ -1,0 +1,25 @@
+version: 2
+
+models:
+  - name: orders_postgres
+    description: "Stagging table for Orders Data"
+    columns:
+      - name: order_id
+        description: "Primary Key for Order Table"
+        tests:
+          - unique
+            not_null
+      - name: order_date
+        description: "Order Date"
+        tests:
+          - not_null
+      - name: customer_name
+        description: "Customer Name"
+        tests:
+          - not_null
+      - name: state
+        tests:
+          - not_null
+      - name: city
+        tests:
+          - not_null
